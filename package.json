@@ -1,0 +1,27 @@
+{
+  "name": "my-ts-template",
+  "version": "1.0.0",
+  "description": "自分用のTypeScriptのテンプレ",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/index.js",
+    "dev": "tsc -w"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SUKEsann2000/my-ts-template.git"
+  },
+  "keywords": [],
+  "author": "SUKEsann2000",
+  "license": "Apache-2.0",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/SUKEsann2000/my-ts-template/issues"
+  },
+  "homepage": "https://github.com/SUKEsann2000/my-ts-template#readme",
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "typescript": "^5.9.3"
+  }
+}
